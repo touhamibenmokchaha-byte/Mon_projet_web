@@ -1,0 +1,164 @@
+
+#logo{
+    margin-right: 150px;
+    transition: all 4s ease-in-out 0s;
+    
+}
+#logo:hover{
+    transform:scale(2); 
+    border-radius: 15px;
+}
+.pers{
+	color: #CE8815;
+	text-align: center;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+	
+}
+img.fig {
+    display: block;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
+.figr{
+    background-color: rgb(230, 214, 186);
+    border-radius: 2px;
+    border: 3px 3px 3px 3px #CE8815;
+}
+body{
+    font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+
+.t1{
+    text-align: center;
+}
+@media screen and (max-width:768px){
+
+    .menu{
+   flex-direction:column;
+   }
+       .galerie{
+           grid-template-columns:1fr;
+       }
+   
+       .galerie img{
+           width:100%;
+       }
+   }
+ul li{
+    list-style: none;
+    font-weight: bold;
+}
+ul li a{
+    text-decoration: none;
+    color: inherit;
+    border-bottom: none;
+}
+.div1,nav,ul,footer{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap: 20px;
+    padding-top: 10px;
+}
+#submit{
+    width: 500px;
+    height: 25px;
+    background-color: #CE8815;
+}
+#h2{
+    text-align: center;
+}
+#figure{
+    justify-content:center;
+    flex-wrap:wrap;
+    gap: 20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+header {
+    width: 100%;
+    min-height: 70px;
+    background-color: #CE8815;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+header h3{
+    color: white;
+    text-align: center;
+}
+
+section {
+    width: 100%;
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+iframe {
+    width: 100%;
+    flex: 1;
+    min-height: 350px;
+    border: none;
+    overflow: hidden;
+}
+
+footer {
+    width: 100%;
+    background-color: #CE8815;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.dt{
+    color: #CE8815;
+    font-size: 20px;
+    text-align: center;
+}
+.com{
+    font-size: 30px;
+    color: #CE8815;
+    border: 2px solid #CE8815;
+    display: block;
+    margin: 0 auto;
+    border-radius: 4px;
+    gap: 12px;
+}
+.nt{
+    text-align: center;
+    
+}
+a{
+    text-decoration: none;
+}
+#input{
+    width: 50px;
+}
+label{
+    font-weight: bold;
+}
+form{
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+}

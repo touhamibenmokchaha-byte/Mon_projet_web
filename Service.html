@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Service</title>
+    <link rel="stylesheet" href="style_css\style.css" type="text/css" />
+  </head>
+  <body>
+    <h1 class="pers">COMMANDE & CONTACT</h1>
+    <p class="t1">
+      Finaliser votre commande de tableau personnalisé de Bizerte ou posez-nous
+      vos questions.
+    </p>
+    <form action="valider.html" onsubmit="return verif()">
+      <h1>Fiche de Commande/Contact</h1>
+      <br />
+      <label for="">Nom complet</label><br />
+      <input
+        type="text"
+        name=""
+        id="nom"
+        placeholder="e.g.Jean Dupont"
+        class="input"
+      /><br /><br />
+      <label for="">Téléphone / GSM</label><br />
+      <input
+        type="tel"
+        name=""
+        id="tel"
+        placeholder="e.g. +216 xx xxx xxx"
+        class="input"
+      /><br /><br />
+      <label for="">Ville de livraison</label><br />
+      <input
+        type="text"
+        name=""
+        id="ville"
+        placeholder="e.g. Bizerte , Tunis , Béja ...."
+        class="input"
+      /><br /><br />
+      <label for="">Message / Instructions spécifiques</label><br />
+      <textarea name="" id="text" cols="30" rows="10"></textarea>
+      <br />
+      <input type="submit" value="Envoyer" class="com" />
+      <p id="res"></p>
+    </form>
+    <script src="controle js\controle.js"></script>
+  </body>
+</html>
